@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "impostor": "Qual é seu maior sonho?",
+      "players": "O que você quer realizar esse ano?"
+    },
+    {
+      "impostor": "Se pudesse viajar para qualquer lugar, onde iria?",
+      "players": "Qual é seu destino de viagem favorito?"
+    },
+    {
+      "impostor": "Qual é sua comida favorita?",
+      "players": "O que você gosta de comer no fim de semana?"
+    },
+    {
+      "impostor": "Qual é seu filme favorito?",
+      "players": "Qual gênero de filme você mais assiste?"
+    },
+    {
+      "impostor": "Qual é sua música favorita?",
+      "players": "Qual artista você mais ouve?"
+    },
+    {
+      "impostor": "Qual é seu livro favorito?",
+      "players": "Qual gênero de livro você prefere?"
+    },
+    {
+      "impostor": "Qual é seu hobby favorito?",
+      "players": "O que você gosta de fazer nas horas livres?"
+    },
+    {
+      "impostor": "Qual é seu esporte favorito?",
+      "players": "Qual esporte você pratica ou gostaria de praticar?"
+    },
+    {
+      "impostor": "Qual é sua cor favorita?",
+      "players": "Qual cor você mais usa?"
+    },
+    {
+      "impostor": "Qual é seu animal favorito?",
+      "players": "Qual animal você gostaria de ter como estimação?"
+    },
+    {
+      "impostor": "Qual é sua estação do ano favorita?",
+      "players": "Em qual estação você nasceu?"
+    },
+    {
+      "impostor": "Qual é seu dia da semana favorito?",
+      "players": "Qual dia você prefere para sair?"
+    },
+    {
+      "impostor": "Qual é sua hora do dia favorita?",
+      "players": "Você é matutino ou noturno?"
+    },
+    {
+      "impostor": "Qual é seu maior medo?",
+      "players": "O que mais te deixa nervoso?"
+    },
+    {
+      "impostor": "Qual é sua maior qualidade?",
+      "players": "Qual é seu melhor atributo?"
+    },
+    {
+      "impostor": "Qual é seu maior defeito?",
+      "players": "O que você gostaria de melhorar em si mesmo?"
+    },
+    {
+      "impostor": "Qual é sua maior conquista?",
+      "players": "Do que você mais se orgulha?"
+    },
+    {
+      "impostor": "Qual é seu maior arrependimento?",
+      "players": "O que você gostaria de ter feito diferente?"
+    },
+    {
+      "impostor": "Qual é sua maior esperança?",
+      "players": "O que você espera para o futuro?"
+    },
+    {
+      "impostor": "Qual é sua maior frustração?",
+      "players": "O que mais te deixa triste?"
+    },
+    {
+      "impostor": "Qual é sua maior alegria?",
+      "players": "O que mais te faz feliz?"
+    },
+    {
+      "impostor": "Qual é sua maior inspiração?",
+      "players": "Quem você mais admira?"
+    },
+    {
+      "impostor": "Qual é sua maior paixão?",
+      "players": "O que você ama fazer?"
+    },
+    {
+      "impostor": "Qual é sua maior fraqueza?",
+      "players": "Em que você sente mais dificuldade?"
+    },
+    {
+      "impostor": "Qual é sua maior força?",
+      "players": "Em que você é mais hábil?"
+    },
+    {
+      "impostor": "Qual é seu maior talento?",
+      "players": "Em que você se destaca?"
+    },
+    {
+      "impostor": "Qual é seu maior dom?",
+      "players": "Qual é seu melhor presente?"
+    },
+    {
+      "impostor": "Qual é seu maior desejo?",
+      "players": "O que você mais quer na vida?"
+    },
+    {
+      "impostor": "Qual é seu maior segredo?",
+      "players": "O que poucos sabem sobre você?"
+    },
+    {
+      "impostor": "Qual é sua maior lição aprendida?",
+      "players": "O que a vida te ensinou?"
+    },
+    {
+      "impostor": "Se você tivesse um superpoder, qual seria?",
+      "players": "Qual superpoder você gostaria de ter?"
+    },
+    {
+      "impostor": "Se você pudesse mudar uma coisa no mundo, o que seria?",
+      "players": "O que você mudaria na sociedade?"
+    },
+    {
+      "impostor": "Se você pudesse voltar no tempo, quando iria?",
+      "players": "Qual período histórico você gostaria de visitar?"
+    },
+    {
+      "impostor": "Se você pudesse ser outra pessoa, quem seria?",
+      "players": "Qual pessoa você gostaria de ser por um dia?"
+    },
+    {
+      "impostor": "Se você pudesse ter qualquer trabalho, qual seria?",
+      "players": "Qual é sua profissão ideal?"
+    },
+    {
+      "impostor": "Se você pudesse viver em qualquer lugar, onde seria?",
+      "players": "Qual é seu lugar ideal para morar?"
+    },
+    {
+      "impostor": "Se você pudesse ter qualquer habilidade, qual seria?",
+      "players": "Qual habilidade você gostaria de desenvolver?"
+    },
+    {
+      "impostor": "Se você pudesse conhecer qualquer pessoa, quem seria?",
+      "players": "Qual celebridade você gostaria de conhecer?"
+    },
+    {
+      "impostor": "Se você pudesse fazer qualquer coisa sem consequências, o que faria?",
+      "players": "O que você faria se não tivesse medo?"
+    },
+    {
+      "impostor": "Se você tivesse um dia livre, como o passaria?",
+      "players": "Como você gostaria de passar um fim de semana?"
+    },
+    {
+      "impostor": "Qual é a melhor lembrança que você tem?",
+      "players": "Qual é seu melhor momento de infância?"
+    },
+    {
+      "impostor": "Qual é a pior lembrança que você tem?",
+      "players": "Qual é o momento mais difícil que você já viveu?"
+    },
+    {
+      "impostor": "Qual é a pessoa mais importante para você?",
+      "players": "Quem você mais ama?"
+    },
+    {
+      "impostor": "Qual é a pessoa que mais te influenciou?",
+      "players": "Quem foi seu maior mentor?"
+    },
+    {
+      "impostor": "Qual é a coisa mais valiosa que você possui?",
+      "players": "O que você mais preza?"
+    },
+    {
+      "impostor": "Qual é a coisa que mais te falta?",
+      "players": "O que você gostaria de ter?"
+    },
+    {
+      "impostor": "Qual é a verdade que mais dói?",
+      "players": "Qual é a realidade mais difícil de aceitar?"
+    },
+    {
+      "impostor": "Qual é a mentira que mais acreditou?",
+      "players": "O que você acreditava que era verdade?"
+    },
+    {
+      "impostor": "Qual é a melhor decisão que você tomou?",
+      "players": "Qual foi sua melhor escolha de vida?"
+    },
+    {
+      "impostor": "Qual é a pior decisão que você tomou?",
+      "players": "Qual foi sua pior escolha de vida?"
+    }
+  ]
+}

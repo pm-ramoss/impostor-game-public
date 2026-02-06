@@ -1,0 +1,394 @@
+{
+  "videogames": [
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "platform": "Nintendo Switch",
+      "genre": "Ação-Aventura",
+      "description": "Um épico jogo de ação-aventura em mundo aberto onde você explora um vasto reino, resolve quebra-cabeças ambientais e enfrenta inimigos em combate dinâmico."
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "platform": "Nintendo Switch",
+      "genre": "Plataforma",
+      "description": "Mario viaja por diversos reinos em uma aventura em 3D repleta de criatividade, coletáveis e habilidades com seu chapéu Cappy."
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "platform": "PS4, Xbox One, PC",
+      "genre": "Ação-Aventura",
+      "description": "Uma história intensa sobre cowboy, honra e sobrevivência no Velho Oeste, com mundo aberto altamente detalhado."
+    },
+    {
+      "name": "The Witcher 3: Wild Hunt",
+      "platform": "PS4, Xbox One, PC, Nintendo Switch",
+      "genre": "RPG",
+      "description": "RPG de fantasia com narrativa profunda, missões impactantes e escolhas morais que moldam o destino do mundo."
+    },
+    {
+      "name": "God of War (2018)",
+      "platform": "PS4, PS5",
+      "genre": "Ação",
+      "description": "Kratos e seu filho Atreus embarcam em uma jornada emocionante pela mitologia nórdica."
+    },
+    {
+      "name": "Minecraft",
+      "platform": "Multi",
+      "genre": "Sandbox",
+      "description": "Jogo de construção e sobrevivência em um mundo gerado proceduralmente, onde tudo pode ser transformado."
+    },
+    {
+      "name": "Grand Theft Auto V",
+      "platform": "Multi",
+      "genre": "Ação-Aventura",
+      "description": "Um dos maiores mundos abertos já feitos, com múltiplos protagonistas e infinitas possibilidades de gameplay."
+    },
+    {
+      "name": "Fortnite",
+      "platform": "Multi",
+      "genre": "Battle Royale",
+      "description": "Jogo de tiro em terceira pessoa com construção e modo battle royale competitivo."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "Tiro em primeira pessoa com campanha intensa e multiplayer competitivo."
+    },
+    {
+      "name": "Halo: Combat Evolved",
+      "platform": "Xbox",
+      "genre": "FPS",
+      "description": "Clássico shooter que definiu a franquia Halo e revolucionou o FPS nos consoles."
+    },
+    {
+      "name": "Uncharted 4: A Thief’s End",
+      "platform": "PS4",
+      "genre": "Ação-Aventura",
+      "description": "Aventura cinematográfica com exploração, tiroteios e narrativa envolvente."
+    },
+    {
+      "name": "The Last of Us Part II",
+      "platform": "PS4",
+      "genre": "Ação",
+      "description": "Sequência emocional com combate tenso e uma das melhores narrativas da geração."
+    },
+    {
+      "name": "Persona 5 Royal",
+      "platform": "PS4",
+      "genre": "RPG",
+      "description": "RPG japonês com temática de vida escolar, ação por turnos e estilo artístico marcante."
+    },
+    {
+      "name": "Animal Crossing: New Horizons",
+      "platform": "Nintendo Switch",
+      "genre": "Simulação",
+      "description": "Simulação de vida tranquila em uma ilha, com crafting, decoração e interação social."
+    },
+    {
+      "name": "Overwatch",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "Tiro em primeira pessoa com foco em heróis e trabalho em equipe."
+    },
+    {
+      "name": "Street Fighter II",
+      "platform": "Multi",
+      "genre": "Luta",
+      "description": "Um dos maiores clássicos dos jogos de luta, com personagens icônicos e combos técnicos."
+    },
+    {
+      "name": "Final Fantasy VII",
+      "platform": "PlayStation",
+      "genre": "RPG",
+      "description": "RPG clássico com história emocional, personagens marcantes e batalha por turnos."
+    },
+    {
+      "name": "Silent Hill 2",
+      "platform": "PS2",
+      "genre": "Terror",
+      "description": "Survival horror psicológico que influencia o gênero até hoje."
+    },
+    {
+      "name": "Resident Evil 4",
+      "platform": "Multi",
+      "genre": "Terror de Sobrevivência",
+      "description": "Revolucionou a franquia com câmera sobre o ombro e ação intensa."
+    },
+    {
+      "name": "Tetris",
+      "platform": "Multi",
+      "genre": "Puzzle",
+      "description": "Clássico jogo de encaixar blocos simples e viciante."
+    },
+    {
+      "name": "Doom (1993)",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "Um dos pilares do gênero FPS com ação rápida e labirintos cheios de inimigos."
+    },
+    {
+      "name": "StarCraft",
+      "platform": "PC",
+      "genre": "RTS",
+      "description": "Estratégia em tempo real com três raças distintas e equilíbrio competitivo."
+    },
+    {
+      "name": "Diablo II",
+      "platform": "PC",
+      "genre": "Action RPG",
+      "description": "Cultuado jogo de ação com sistema de loot viciante."
+    },
+    {
+      "name": "Halo 3",
+      "platform": "Xbox 360",
+      "genre": "FPS",
+      "description": "Sequência épica que conclui a trilogia original de Master Chief."
+    },
+    {
+      "name": "Metroid Prime",
+      "platform": "GameCube",
+      "genre": "Ação-Aventura",
+      "description": "Exploração em primeira pessoa com atmosfera isolada e upgrades."
+    },
+    {
+      "name": "Dark Souls",
+      "platform": "Multi",
+      "genre": "Ação-RPG",
+      "description": "Desafio intenso, mundo interligado e combate preciso."
+    },
+    {
+      "name": "Sekiro: Shadows Die Twice",
+      "platform": "Multi",
+      "genre": "Ação",
+      "description": "Ação desafiadora inspirada no Japão feudal com foco em precisão e esquiva."
+    },
+    {
+      "name": "Hollow Knight",
+      "platform": "Multi",
+      "genre": "Metroidvania",
+      "description": "Exploração profunda, combate fluido e mundo artístico sombrio."
+    },
+    {
+      "name": "Celeste",
+      "platform": "Multi",
+      "genre": "Plataforma",
+      "description": "Plataforma desafiadora com história emocional sobre superação."
+    },
+    {
+      "name": "Among Us",
+      "platform": "Multi",
+      "genre": "Party",
+      "description": "Jogo social de dedução onde tripulantes tentam descobrir impostores."
+    },
+    {
+      "name": "God of War III",
+      "platform": "PS3",
+      "genre": "Ação",
+      "description": "Conclusão explosiva da jornada de Kratos contra os deuses."
+    },
+    {
+      "name": "Dragon Age: Origins",
+      "platform": "Multi",
+      "genre": "RPG",
+      "description": "RPG épico com escolhas narrativas impactantes."
+    },
+    {
+      "name": "Mass Effect 2",
+      "platform": "Multi",
+      "genre": "RPG",
+      "description": "Combinação de ação e narrativa cinematográfica no espaço."
+    },
+    {
+      "name": "Portal 2",
+      "platform": "Multi",
+      "genre": "Puzzle",
+      "description": "é um jogo de quebra-cabeça em primeira pessoa onde Chell, a protagonista, retorna à arruinada Aperture Science. Após acordar de um longo coma, ela precisa enfrentar a I.A. homicida, GLaDOS, agora reativada, utilizando o Portal Gun para superar testes complexos e escapar, explorando áreas inexploradas do laboratório com a ajuda de um robô chamado Wheatley. "
+    },
+        {
+      "name": "Monster Hunter: World",
+      "platform": "PS4, Xbox One, PC",
+      "genre": "Ação-RPG",
+      "description": "Caça cooperativa de monstros gigantes em ecossistemas vivos e detalhados."
+    },
+    {
+      "name": "Bloodborne",
+      "platform": "PS4",
+      "genre": "Ação-RPG",
+      "description": "Combate rápido e atmosfera gótica em um mundo lovecraftiano sombrio."
+    },
+    {
+      "name": "Skyrim",
+      "platform": "Multi",
+      "genre": "RPG",
+      "description": "RPG de mundo aberto com liberdade total para explorar, lutar e evoluir."
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "platform": "PS3, Xbox 360, PC",
+      "genre": "RPG",
+      "description": "RPG pós-apocalíptico com decisões profundas e múltiplos finais."
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "platform": "PS5, Xbox Series, PC",
+      "genre": "RPG",
+      "description": "RPG futurista ambientado em Night City, com foco em narrativa e escolhas."
+    },
+    {
+      "name": "Elden Ring",
+      "platform": "Multi",
+      "genre": "Ação-RPG",
+      "description": "Mundo aberto criado em colaboração com George R. R. Martin, focado em exploração e desafio."
+    },
+    {
+      "name": "Assassin’s Creed II",
+      "platform": "Multi",
+      "genre": "Ação-Aventura",
+      "description": "Aventura histórica no Renascimento italiano com parkour e furtividade."
+    },
+    {
+      "name": "Assassin’s Creed Valhalla",
+      "platform": "Multi",
+      "genre": "Ação-RPG",
+      "description": "Saga viking com exploração, combates brutais e construção de assentamentos."
+    },
+    {
+      "name": "Far Cry 3",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "FPS em mundo aberto com vilão icônico e liberdade de abordagem."
+    },
+    {
+      "name": "Far Cry 5",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "Conflito contra uma seita fanática em um mundo aberto nos EUA."
+    },
+    {
+      "name": "Battlefield 1",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "Combates em larga escala ambientados na Primeira Guerra Mundial."
+    },
+    {
+      "name": "Battlefield 4",
+      "platform": "Multi",
+      "genre": "FPS",
+      "description": "FPS militar moderno com mapas massivos e destruição dinâmica."
+    },
+    {
+      "name": "League of Legends",
+      "platform": "PC",
+      "genre": "MOBA",
+      "description": "Jogo competitivo de estratégia em equipe com campeões variados."
+    },
+    {
+      "name": "Dota 2",
+      "platform": "PC",
+      "genre": "MOBA",
+      "description": "MOBA complexo e altamente competitivo com forte cenário de eSports."
+    },
+    {
+      "name": "Counter-Strike: Global Offensive",
+      "platform": "PC",
+      "genre": "FPS",
+      "description": "FPS tático focado em trabalho em equipe e precisão."
+    },
+    {
+      "name": "Valorant",
+      "platform": "PC",
+      "genre": "FPS",
+      "description": "FPS tático com personagens que possuem habilidades especiais."
+    },
+    {
+      "name": "Apex Legends",
+      "platform": "Multi",
+      "genre": "Battle Royale",
+      "description": "Battle royale rápido com heróis e movimentação fluida."
+    },
+    {
+      "name": "PUBG: Battlegrounds",
+      "platform": "Multi",
+      "genre": "Battle Royale",
+      "description": "Battle royale realista focado em sobrevivência e estratégia."
+    },
+    {
+      "name": "The Sims 4",
+      "platform": "Multi",
+      "genre": "Simulação",
+      "description": "Simulador de vida onde você cria histórias, casas e relacionamentos."
+    },
+    {
+      "name": "SimCity (2013)",
+      "platform": "PC",
+      "genre": "Simulação",
+      "description": "Construção e gerenciamento de cidades com foco em planejamento urbano."
+    },
+    {
+      "name": "Cities: Skylines",
+      "platform": "Multi",
+      "genre": "Simulação",
+      "description": "Simulador moderno e profundo de construção de cidades."
+    },
+    {
+      "name": "Civilization VI",
+      "platform": "Multi",
+      "genre": "Estratégia",
+      "description": "Construa um império que resista ao teste do tempo."
+    },
+    {
+      "name": "Age of Empires II",
+      "platform": "PC",
+      "genre": "RTS",
+      "description": "Estratégia em tempo real clássica com civilizações históricas."
+    },
+    {
+      "name": "Age of Empires IV",
+      "platform": "PC",
+      "genre": "RTS",
+      "description": "Versão moderna do clássico RTS com foco histórico."
+    },
+    {
+      "name": "XCOM 2",
+      "platform": "Multi",
+      "genre": "Estratégia por Turnos",
+      "description": "Combate tático contra invasão alienígena com decisões permanentes."
+    },
+    {
+      "name": "Stardew Valley",
+      "platform": "Multi",
+      "genre": "Simulação",
+      "description": "Vida no campo, agricultura, relacionamentos e exploração."
+    },
+    {
+      "name": "Terraria",
+      "platform": "Multi",
+      "genre": "Sandbox",
+      "description": "Exploração, crafting e combate em mundo 2D."
+    },
+    {
+      "name": "Dead Cells",
+      "platform": "Multi",
+      "genre": "Roguelike",
+      "description": "Ação rápida em 2D com progressão baseada em tentativas."
+    },
+    {
+      "name": "Hades",
+      "platform": "Multi",
+      "genre": "Roguelike",
+      "description": "Combate ágil e narrativa forte baseada na mitologia grega."
+    },
+    {
+      "name": "Cuphead",
+      "platform": "Multi",
+      "genre": "Plataforma",
+      "description": "Desafio intenso com visual inspirado em desenhos dos anos 1930."
+    },
+    {
+      "name": "Undertale",
+      "platform": "Multi",
+      "genre": "RPG",
+      "description": "RPG indie onde suas escolhas realmente importam."
+    }
+  ]
+}
